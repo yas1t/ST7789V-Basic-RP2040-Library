@@ -1,0 +1,3851 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 99,
+					"id" : "Doxygen::doxygen::@eb2eaa7b8b44fcb63099",
+					"jsonFile" : "target-Doxygen__doxygen-Release-69ceba41feb22c2c2b5f.json",
+					"name" : "Doxygen::doxygen",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "Python3::Interpreter::@efaae0dfea37ab6992ce",
+					"jsonFile" : "target-Python3__Interpreter-Release-6c0f09ce57a8c187cca0.json",
+					"name" : "Python3::Interpreter",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "Python3::InterpreterMultiConfig::@efaae0dfea37ab6992ce",
+					"jsonFile" : "target-Python3__InterpreterMultiConfig-Release-5f7dd2bbf0465d3264da.json",
+					"name" : "Python3::InterpreterMultiConfig",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "_pico_sdk_inclusion_marker::@61333d890cfc0aafb00f",
+					"jsonFile" : "target-_pico_sdk_inclusion_marker-Release-78a275811c558fd1ebfe.json",
+					"name" : "_pico_sdk_inclusion_marker",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "_pico_sdk_pre_init_marker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-_pico_sdk_pre_init_marker-Release-a426e23f598169fe75c0.json",
+					"name" : "_pico_sdk_pre_init_marker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 49,
+					"id" : "boot_bootrom_headers::@441e0f260b6c69e5f9a4",
+					"jsonFile" : "target-boot_bootrom_headers-Release-376671483ce9e3a78edc.json",
+					"name" : "boot_bootrom_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "boot_picobin_headers::@f20720a4ce9e177f0edc",
+					"jsonFile" : "target-boot_picobin_headers-Release-71350a0ba4ef234d2a47.json",
+					"name" : "boot_picobin_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "boot_picoboot_headers::@0e1ac33acb3c4960625d",
+					"jsonFile" : "target-boot_picoboot_headers-Release-1db84309c4e662779ae6.json",
+					"name" : "boot_picoboot_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "boot_stage2_headers::@efaae0dfea37ab6992ce",
+					"jsonFile" : "target-boot_stage2_headers-Release-4c8dd5fd6d3c3a8736ad.json",
+					"name" : "boot_stage2_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "boot_stage2_headers_headers::@efaae0dfea37ab6992ce",
+					"jsonFile" : "target-boot_stage2_headers_headers-Release-acc6e2e4dce139be56d5.json",
+					"name" : "boot_stage2_headers_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "boot_uf2_headers::@2bfc8393dcdd6788a3f6",
+					"jsonFile" : "target-boot_uf2_headers-Release-d06cd43ab17ea1850c69.json",
+					"name" : "boot_uf2_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 75,
+					"id" : "cmsis_core::@1d38ff7600274c0f15cf",
+					"jsonFile" : "target-cmsis_core-Release-3189cd226e19a862448d.json",
+					"name" : "cmsis_core",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 75,
+					"id" : "cmsis_core_headers::@1d38ff7600274c0f15cf",
+					"jsonFile" : "target-cmsis_core_headers-Release-ba27d0e2956e9891a63d.json",
+					"name" : "cmsis_core_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 22,
+					"id" : "hardware_adc::@7313017c71190d9e4bbf",
+					"jsonFile" : "target-hardware_adc-Release-c8205b6b2d409a39865f.json",
+					"name" : "hardware_adc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 22,
+					"id" : "hardware_adc_headers::@7313017c71190d9e4bbf",
+					"jsonFile" : "target-hardware_adc_headers-Release-f6f089741027018615c3.json",
+					"name" : "hardware_adc_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 21,
+					"id" : "hardware_base::@a5773296b645d6c30352",
+					"jsonFile" : "target-hardware_base-Release-e464ac2ff3deda96011d.json",
+					"name" : "hardware_base",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 21,
+					"id" : "hardware_base_headers::@a5773296b645d6c30352",
+					"jsonFile" : "target-hardware_base_headers-Release-75975447bf38a5ea5f90.json",
+					"name" : "hardware_base_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 23,
+					"id" : "hardware_boot_lock::@8bad4e60087af3637f83",
+					"jsonFile" : "target-hardware_boot_lock-Release-aeee63df77b4354a1cec.json",
+					"name" : "hardware_boot_lock",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 23,
+					"id" : "hardware_boot_lock_headers::@8bad4e60087af3637f83",
+					"jsonFile" : "target-hardware_boot_lock_headers-Release-5fd666f8aaa04c00efcc.json",
+					"name" : "hardware_boot_lock_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 16,
+					"id" : "hardware_claim::@25444e7956dbbf3aa99e",
+					"jsonFile" : "target-hardware_claim-Release-0090888e7fc2015577ed.json",
+					"name" : "hardware_claim",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 16,
+					"id" : "hardware_claim_headers::@25444e7956dbbf3aa99e",
+					"jsonFile" : "target-hardware_claim_headers-Release-87ec3c14748e3e85acd8.json",
+					"name" : "hardware_claim_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 24,
+					"id" : "hardware_clocks::@252b8e5380721ae85cc3",
+					"jsonFile" : "target-hardware_clocks-Release-e40f33ceb021dbd40ca9.json",
+					"name" : "hardware_clocks",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 24,
+					"id" : "hardware_clocks_headers::@252b8e5380721ae85cc3",
+					"jsonFile" : "target-hardware_clocks_headers-Release-a717019a841cf7a8a71f.json",
+					"name" : "hardware_clocks_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 25,
+					"id" : "hardware_divider::@5112540209051185ae08",
+					"jsonFile" : "target-hardware_divider-Release-69021dc799daa802abef.json",
+					"name" : "hardware_divider",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 25,
+					"id" : "hardware_divider_headers::@5112540209051185ae08",
+					"jsonFile" : "target-hardware_divider_headers-Release-0f0336e18ea3f0925bc6.json",
+					"name" : "hardware_divider_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 26,
+					"id" : "hardware_dma::@0fb4e5fe7d96da9dd1e8",
+					"jsonFile" : "target-hardware_dma-Release-cbe937ca89d6537935a6.json",
+					"name" : "hardware_dma",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 26,
+					"id" : "hardware_dma_headers::@0fb4e5fe7d96da9dd1e8",
+					"jsonFile" : "target-hardware_dma_headers-Release-0ae2aba971ac8509c649.json",
+					"name" : "hardware_dma_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 27,
+					"id" : "hardware_exception::@f7caa2d380f625680559",
+					"jsonFile" : "target-hardware_exception-Release-ddad153a7c7dae5534e4.json",
+					"name" : "hardware_exception",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 27,
+					"id" : "hardware_exception_headers::@f7caa2d380f625680559",
+					"jsonFile" : "target-hardware_exception_headers-Release-a2273f66924c8c7d298e.json",
+					"name" : "hardware_exception_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 28,
+					"id" : "hardware_flash::@49aa2da6eab3b3a59dee",
+					"jsonFile" : "target-hardware_flash-Release-e85417227fc860c0f4cc.json",
+					"name" : "hardware_flash",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 28,
+					"id" : "hardware_flash_headers::@49aa2da6eab3b3a59dee",
+					"jsonFile" : "target-hardware_flash_headers-Release-b9b39e73e9c539a8db1a.json",
+					"name" : "hardware_flash_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 29,
+					"id" : "hardware_gpio::@ef60da2a8d08f1b751dd",
+					"jsonFile" : "target-hardware_gpio-Release-d2620e77820994f4d157.json",
+					"name" : "hardware_gpio",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 29,
+					"id" : "hardware_gpio_headers::@ef60da2a8d08f1b751dd",
+					"jsonFile" : "target-hardware_gpio_headers-Release-9f44c70ed754340e67a9.json",
+					"name" : "hardware_gpio_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 30,
+					"id" : "hardware_i2c::@bdef0ded4bb164050636",
+					"jsonFile" : "target-hardware_i2c-Release-218c43bd61b76758290e.json",
+					"name" : "hardware_i2c",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 30,
+					"id" : "hardware_i2c_headers::@bdef0ded4bb164050636",
+					"jsonFile" : "target-hardware_i2c_headers-Release-fdcf954dc49e719c3e8f.json",
+					"name" : "hardware_i2c_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 31,
+					"id" : "hardware_interp::@2bc84a2f482b1cca8f70",
+					"jsonFile" : "target-hardware_interp-Release-4c9be00bd529044eb232.json",
+					"name" : "hardware_interp",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 31,
+					"id" : "hardware_interp_headers::@2bc84a2f482b1cca8f70",
+					"jsonFile" : "target-hardware_interp_headers-Release-6fb3bc22997cccdf827b.json",
+					"name" : "hardware_interp_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 32,
+					"id" : "hardware_irq::@381ff19abb5cef8d2924",
+					"jsonFile" : "target-hardware_irq-Release-16bbbdbae351a03fe436.json",
+					"name" : "hardware_irq",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 32,
+					"id" : "hardware_irq_headers::@381ff19abb5cef8d2924",
+					"jsonFile" : "target-hardware_irq_headers-Release-37e05a9a312caca90bf7.json",
+					"name" : "hardware_irq_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 33,
+					"id" : "hardware_pio::@e01f79172179c7736f7b",
+					"jsonFile" : "target-hardware_pio-Release-e8eea800e85421d31ebc.json",
+					"name" : "hardware_pio",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 33,
+					"id" : "hardware_pio_headers::@e01f79172179c7736f7b",
+					"jsonFile" : "target-hardware_pio_headers-Release-943402d452973e11af32.json",
+					"name" : "hardware_pio_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 34,
+					"id" : "hardware_pll::@864132fa0bc404aa48a8",
+					"jsonFile" : "target-hardware_pll-Release-9645d3e5c6bd8ec5abc9.json",
+					"name" : "hardware_pll",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 34,
+					"id" : "hardware_pll_headers::@864132fa0bc404aa48a8",
+					"jsonFile" : "target-hardware_pll_headers-Release-abc4083101038fc153b2.json",
+					"name" : "hardware_pll_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 35,
+					"id" : "hardware_pwm::@e5ce456a53d74a369a3f",
+					"jsonFile" : "target-hardware_pwm-Release-090e47d7f5d736341344.json",
+					"name" : "hardware_pwm",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 35,
+					"id" : "hardware_pwm_headers::@e5ce456a53d74a369a3f",
+					"jsonFile" : "target-hardware_pwm_headers-Release-b6b8967fb8771d3c8958.json",
+					"name" : "hardware_pwm_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 18,
+					"id" : "hardware_regs::@993cf3edb526d4d3351b",
+					"jsonFile" : "target-hardware_regs-Release-39809e2ebaf6c1643c93.json",
+					"name" : "hardware_regs",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 18,
+					"id" : "hardware_regs_headers::@993cf3edb526d4d3351b",
+					"jsonFile" : "target-hardware_regs_headers-Release-df77a577fe4e95560e38.json",
+					"name" : "hardware_regs_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 36,
+					"id" : "hardware_resets::@622030ee2b89d8666202",
+					"jsonFile" : "target-hardware_resets-Release-ae58941c15e154ca9240.json",
+					"name" : "hardware_resets",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 36,
+					"id" : "hardware_resets_headers::@622030ee2b89d8666202",
+					"jsonFile" : "target-hardware_resets_headers-Release-d611b76a5a0502d61846.json",
+					"name" : "hardware_resets_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 37,
+					"id" : "hardware_rosc::@0979500de55c13be671f",
+					"jsonFile" : "target-hardware_rosc-Release-ca7619d23ae94105b6e6.json",
+					"name" : "hardware_rosc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 37,
+					"id" : "hardware_rosc_headers::@0979500de55c13be671f",
+					"jsonFile" : "target-hardware_rosc_headers-Release-f8b4b97ea927b956cb8b.json",
+					"name" : "hardware_rosc_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 38,
+					"id" : "hardware_rtc::@ca318d23063b9209ea19",
+					"jsonFile" : "target-hardware_rtc-Release-5be2a6498a1035eca921.json",
+					"name" : "hardware_rtc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 38,
+					"id" : "hardware_rtc_headers::@ca318d23063b9209ea19",
+					"jsonFile" : "target-hardware_rtc_headers-Release-99579cd722b718b2a9cd.json",
+					"name" : "hardware_rtc_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 39,
+					"id" : "hardware_spi::@eafa2cefbeacba1047b8",
+					"jsonFile" : "target-hardware_spi-Release-598cc6a5c8d7f5644650.json",
+					"name" : "hardware_spi",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 39,
+					"id" : "hardware_spi_headers::@eafa2cefbeacba1047b8",
+					"jsonFile" : "target-hardware_spi_headers-Release-83cc2fd0ddb1028172de.json",
+					"name" : "hardware_spi_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 19,
+					"id" : "hardware_structs::@f6e33ac2b299bc3fc920",
+					"jsonFile" : "target-hardware_structs-Release-a090715d66f01959989b.json",
+					"name" : "hardware_structs",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 19,
+					"id" : "hardware_structs_headers::@f6e33ac2b299bc3fc920",
+					"jsonFile" : "target-hardware_structs_headers-Release-56bd3a1e38a62d3d5673.json",
+					"name" : "hardware_structs_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 40,
+					"id" : "hardware_sync::@786cdbe0562c81b78078",
+					"jsonFile" : "target-hardware_sync-Release-77c9f78e09c9d1eebf0a.json",
+					"name" : "hardware_sync",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 40,
+					"id" : "hardware_sync_headers::@786cdbe0562c81b78078",
+					"jsonFile" : "target-hardware_sync_headers-Release-8e1626391b9dc3a6af37.json",
+					"name" : "hardware_sync_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 41,
+					"id" : "hardware_sync_spin_lock::@8f3aed3a1fdc530021b6",
+					"jsonFile" : "target-hardware_sync_spin_lock-Release-771837bdfac23865f4c6.json",
+					"name" : "hardware_sync_spin_lock",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 41,
+					"id" : "hardware_sync_spin_lock_headers::@8f3aed3a1fdc530021b6",
+					"jsonFile" : "target-hardware_sync_spin_lock_headers-Release-172255d113f0cb982339.json",
+					"name" : "hardware_sync_spin_lock_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 42,
+					"id" : "hardware_ticks::@f1684d0651811fba007d",
+					"jsonFile" : "target-hardware_ticks-Release-c500d84dc88b121de899.json",
+					"name" : "hardware_ticks",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 42,
+					"id" : "hardware_ticks_headers::@f1684d0651811fba007d",
+					"jsonFile" : "target-hardware_ticks_headers-Release-92ae7495f841e936c782.json",
+					"name" : "hardware_ticks_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 43,
+					"id" : "hardware_timer::@f60a61f0194575541685",
+					"jsonFile" : "target-hardware_timer-Release-62557ef3a2f6dac2c593.json",
+					"name" : "hardware_timer",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 43,
+					"id" : "hardware_timer_headers::@f60a61f0194575541685",
+					"jsonFile" : "target-hardware_timer_headers-Release-0511a8993bddbb5da996.json",
+					"name" : "hardware_timer_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 44,
+					"id" : "hardware_uart::@6760ac481d50fbd80aa4",
+					"jsonFile" : "target-hardware_uart-Release-2587eb1a0703e86a1890.json",
+					"name" : "hardware_uart",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 44,
+					"id" : "hardware_uart_headers::@6760ac481d50fbd80aa4",
+					"jsonFile" : "target-hardware_uart_headers-Release-ff166f30fc505705e37a.json",
+					"name" : "hardware_uart_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 45,
+					"id" : "hardware_vreg::@d5efd3b638ba54121858",
+					"jsonFile" : "target-hardware_vreg-Release-55ba0a8ed30d36e27b42.json",
+					"name" : "hardware_vreg",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 45,
+					"id" : "hardware_vreg_headers::@d5efd3b638ba54121858",
+					"jsonFile" : "target-hardware_vreg_headers-Release-99c24b782e7a285d8422.json",
+					"name" : "hardware_vreg_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 46,
+					"id" : "hardware_watchdog::@fe39872c9224b6b44cb2",
+					"jsonFile" : "target-hardware_watchdog-Release-94845d5566331baf8160.json",
+					"name" : "hardware_watchdog",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 46,
+					"id" : "hardware_watchdog_headers::@fe39872c9224b6b44cb2",
+					"jsonFile" : "target-hardware_watchdog_headers-Release-f8bab24888b4c136829d.json",
+					"name" : "hardware_watchdog_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 47,
+					"id" : "hardware_xip_cache::@d89a83f4604ba86630cb",
+					"jsonFile" : "target-hardware_xip_cache-Release-b074f42cd3428563b18f.json",
+					"name" : "hardware_xip_cache",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 47,
+					"id" : "hardware_xip_cache_headers::@d89a83f4604ba86630cb",
+					"jsonFile" : "target-hardware_xip_cache_headers-Release-00d064a3c79b8a2255f4.json",
+					"name" : "hardware_xip_cache_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 48,
+					"id" : "hardware_xosc::@1b79692a888f9c5e3d4b",
+					"jsonFile" : "target-hardware_xosc-Release-ee05c5a547999c124f73.json",
+					"name" : "hardware_xosc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 48,
+					"id" : "hardware_xosc_headers::@1b79692a888f9c5e3d4b",
+					"jsonFile" : "target-hardware_xosc_headers-Release-d02b16654baf97ed0f12.json",
+					"name" : "hardware_xosc_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 54,
+					"id" : "pico_aon_timer::@ca89fbf7ca781a92dbd7",
+					"jsonFile" : "target-pico_aon_timer-Release-7e71dab76cc81136e522.json",
+					"name" : "pico_aon_timer",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 54,
+					"id" : "pico_aon_timer_headers::@ca89fbf7ca781a92dbd7",
+					"jsonFile" : "target-pico_aon_timer_headers-Release-0d111ab84a448ffb7e76.json",
+					"name" : "pico_aon_timer_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_base::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_base-Release-edad12f03e40c23fddee.json",
+					"name" : "pico_async_context_base",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_base_headers::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_base_headers-Release-2a23a9cb698637ed2e61.json",
+					"name" : "pico_async_context_base_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_freertos::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_freertos-Release-11fba6b550ec7e010684.json",
+					"name" : "pico_async_context_freertos",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_freertos_headers::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_freertos_headers-Release-c0afd6cfdedcb1b034b8.json",
+					"name" : "pico_async_context_freertos_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_poll::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_poll-Release-8371b5d57bb7cf85e99b.json",
+					"name" : "pico_async_context_poll",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_poll_headers::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_poll_headers-Release-d626efd318b27af1f4ab.json",
+					"name" : "pico_async_context_poll_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_threadsafe_background::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_threadsafe_background-Release-5b3c4be089fd0350e3c0.json",
+					"name" : "pico_async_context_threadsafe_background",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 80,
+					"id" : "pico_async_context_threadsafe_background_headers::@2bada4798cde7aec159e",
+					"jsonFile" : "target-pico_async_context_threadsafe_background_headers-Release-2f70f7d72fbfa06c23fc.json",
+					"name" : "pico_async_context_threadsafe_background_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 59,
+					"id" : "pico_atomic::@897a091375db775bac4c",
+					"jsonFile" : "target-pico_atomic-Release-1681b32ed0c1513e5c82.json",
+					"name" : "pico_atomic",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 59,
+					"id" : "pico_atomic_headers::@897a091375db775bac4c",
+					"jsonFile" : "target-pico_atomic_headers-Release-7b00909d25784773b6cd.json",
+					"name" : "pico_atomic_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "pico_base::@33789676aab31f619839",
+					"jsonFile" : "target-pico_base-Release-f3ea273ec8f7b92b9498.json",
+					"name" : "pico_base",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "pico_base_headers::@33789676aab31f619839",
+					"jsonFile" : "target-pico_base_headers-Release-83dc379c6a801e80c875.json",
+					"name" : "pico_base_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "pico_binary_info::@2be179807169b375a57c",
+					"jsonFile" : "target-pico_binary_info-Release-e5cc14d7e147c261ff4f.json",
+					"name" : "pico_binary_info",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "pico_binary_info_headers::@2be179807169b375a57c",
+					"jsonFile" : "target-pico_binary_info_headers-Release-0ee69579cb8fa6293d2a.json",
+					"name" : "pico_binary_info_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 60,
+					"id" : "pico_bit_ops::@29d4edaf53e96bb95837",
+					"jsonFile" : "target-pico_bit_ops-Release-9b203af3ab59af518da5.json",
+					"name" : "pico_bit_ops",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 60,
+					"id" : "pico_bit_ops_compiler::@29d4edaf53e96bb95837",
+					"jsonFile" : "target-pico_bit_ops_compiler-Release-19b5812d44074ad89aaa.json",
+					"name" : "pico_bit_ops_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 60,
+					"id" : "pico_bit_ops_compiler_headers::@29d4edaf53e96bb95837",
+					"jsonFile" : "target-pico_bit_ops_compiler_headers-Release-a8ba289407c543f2eab3.json",
+					"name" : "pico_bit_ops_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 60,
+					"id" : "pico_bit_ops_default::@29d4edaf53e96bb95837",
+					"jsonFile" : "target-pico_bit_ops_default-Release-7170dee300a22687015d.json",
+					"name" : "pico_bit_ops_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "pico_bit_ops_headers::@4c138bd7234ff2fdcb61",
+					"jsonFile" : "target-pico_bit_ops_headers-Release-8cb771adadb1d3608a85.json",
+					"name" : "pico_bit_ops_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 60,
+					"id" : "pico_bit_ops_pico::@29d4edaf53e96bb95837",
+					"jsonFile" : "target-pico_bit_ops_pico-Release-cbe47a88278bb3beed00.json",
+					"name" : "pico_bit_ops_pico",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 60,
+					"id" : "pico_bit_ops_pico_headers::@29d4edaf53e96bb95837",
+					"jsonFile" : "target-pico_bit_ops_pico_headers-Release-89392d4020c9be70be72.json",
+					"name" : "pico_bit_ops_pico_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 55,
+					"id" : "pico_bootrom::@5b7a36be3eedb58ea3ff",
+					"jsonFile" : "target-pico_bootrom-Release-abf6d6451ebc0698e446.json",
+					"name" : "pico_bootrom",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 55,
+					"id" : "pico_bootrom_headers::@5b7a36be3eedb58ea3ff",
+					"jsonFile" : "target-pico_bootrom_headers-Release-84232adb3264aa291af3.json",
+					"name" : "pico_bootrom_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 55,
+					"id" : "pico_bootrom_headers_headers::@5b7a36be3eedb58ea3ff",
+					"jsonFile" : "target-pico_bootrom_headers_headers-Release-515ab353e67f278806ee.json",
+					"name" : "pico_bootrom_headers_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 56,
+					"id" : "pico_bootsel_via_double_reset::@b20ac36d0bc1e6749031",
+					"jsonFile" : "target-pico_bootsel_via_double_reset-Release-57697f4c40c11441fecd.json",
+					"name" : "pico_bootsel_via_double_reset",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 56,
+					"id" : "pico_bootsel_via_double_reset_headers::@b20ac36d0bc1e6749031",
+					"jsonFile" : "target-pico_bootsel_via_double_reset_headers-Release-b7d9b3a1c777ecf6f7b2.json",
+					"name" : "pico_bootsel_via_double_reset_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_clib_interface::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_clib_interface-Release-8d1e72726fdf07230bb6.json",
+					"name" : "pico_clib_interface",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_clib_interface_headers::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_clib_interface_headers-Release-4b1bc689ddecd3d675f2.json",
+					"name" : "pico_clib_interface_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 87,
+					"id" : "pico_crt0::@16576375c08f837c0ec0",
+					"jsonFile" : "target-pico_crt0-Release-9b69c3ca3e488f0398d8.json",
+					"name" : "pico_crt0",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 87,
+					"id" : "pico_crt0_headers::@16576375c08f837c0ec0",
+					"jsonFile" : "target-pico_crt0_headers-Release-fdc0744965cf5171e018.json",
+					"name" : "pico_crt0_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 89,
+					"id" : "pico_cxx_options::@7742b64696d4b91efa85",
+					"jsonFile" : "target-pico_cxx_options-Release-4e87c41b7ecd75b42b19.json",
+					"name" : "pico_cxx_options",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 89,
+					"id" : "pico_cxx_options_headers::@7742b64696d4b91efa85",
+					"jsonFile" : "target-pico_cxx_options_headers-Release-0182832564ce2c7310f4.json",
+					"name" : "pico_cxx_options_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider-Release-ed2f3cfd6bc62ce0a8d3.json",
+					"name" : "pico_divider",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_compiler::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_compiler-Release-d29739285b06c9505d3f.json",
+					"name" : "pico_divider_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_compiler_headers::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_compiler_headers-Release-571b343b7ab8385de181.json",
+					"name" : "pico_divider_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_default::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_default-Release-dfce398628c0af4d8118.json",
+					"name" : "pico_divider_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_hardware::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_hardware-Release-db5706d1d8b0f551ce66.json",
+					"name" : "pico_divider_hardware",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_hardware_explicit::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_hardware_explicit-Release-6c2218152836760af970.json",
+					"name" : "pico_divider_hardware_explicit",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_hardware_explicit_headers::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_hardware_explicit_headers-Release-4a73f726c22baaf9ae13.json",
+					"name" : "pico_divider_hardware_explicit_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_hardware_headers::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_hardware_headers-Release-7da2c325c4228478ad37.json",
+					"name" : "pico_divider_hardware_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 11,
+					"id" : "pico_divider_headers::@7679f4a0dcb1c54b4c52",
+					"jsonFile" : "target-pico_divider_headers-Release-359fe13fd34113f427d2.json",
+					"name" : "pico_divider_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 61,
+					"id" : "pico_divider_pico::@07fc49347ff7302362f1",
+					"jsonFile" : "target-pico_divider_pico-Release-ef768837e61f56329663.json",
+					"name" : "pico_divider_pico",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double-Release-2f0792801d90cc9e2fb3.json",
+					"name" : "pico_double",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_compiler::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_compiler-Release-fb88e2854ac1c9c39972.json",
+					"name" : "pico_double_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_compiler_headers::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_compiler_headers-Release-093ff2304a36e977e6c0.json",
+					"name" : "pico_double_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_default::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_default-Release-de903538fe017ab6fa87.json",
+					"name" : "pico_double_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_headers::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_headers-Release-0f31c8ac9a437cd5f507.json",
+					"name" : "pico_double_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_none::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_none-Release-eb0641821fb90f5a0f88.json",
+					"name" : "pico_double_none",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_none_headers::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_none_headers-Release-256fdfd5d6716992698b.json",
+					"name" : "pico_double_none_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_pico::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_pico-Release-67a0c047b277bf8708af.json",
+					"name" : "pico_double_pico",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 62,
+					"id" : "pico_double_pico_headers::@ab259a064a43323d6260",
+					"jsonFile" : "target-pico_double_pico_headers-Release-e1ddbfbfe95ad43a2bc2.json",
+					"name" : "pico_double_pico_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 93,
+					"id" : "pico_fix_rp2040_usb_device_enumeration::@d991e5c4e714770d926b",
+					"jsonFile" : "target-pico_fix_rp2040_usb_device_enumeration-Release-47b5c0558a1192951870.json",
+					"name" : "pico_fix_rp2040_usb_device_enumeration",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 93,
+					"id" : "pico_fix_rp2040_usb_device_enumeration_headers::@d991e5c4e714770d926b",
+					"jsonFile" : "target-pico_fix_rp2040_usb_device_enumeration_headers-Release-c4e5c81fa4b59b9bb5e1.json",
+					"name" : "pico_fix_rp2040_usb_device_enumeration_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 64,
+					"id" : "pico_flash::@d0c4b60a6f02ef13fa32",
+					"jsonFile" : "target-pico_flash-Release-731195b4072f0c537cf4.json",
+					"name" : "pico_flash",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 64,
+					"id" : "pico_flash_headers::@d0c4b60a6f02ef13fa32",
+					"jsonFile" : "target-pico_flash_headers-Release-47150d2d629fbd15b4de.json",
+					"name" : "pico_flash_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float-Release-2e5816bcafe91894e23f.json",
+					"name" : "pico_float",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_compiler::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_compiler-Release-9e5f653570449c6a1731.json",
+					"name" : "pico_float_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_compiler_headers::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_compiler_headers-Release-5a4cb54c4e8f2194710f.json",
+					"name" : "pico_float_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_default::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_default-Release-c6dcebd94ba185eb210b.json",
+					"name" : "pico_float_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_headers::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_headers-Release-3b6b6a279dc4b0f52c8a.json",
+					"name" : "pico_float_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_none::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_none-Release-ef4fede73b7cb8455945.json",
+					"name" : "pico_float_none",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_none_headers::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_none_headers-Release-6cffa71c866bc9a42265.json",
+					"name" : "pico_float_none_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_pico::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_pico-Release-03cd008f81f110fc4cf8.json",
+					"name" : "pico_float_pico",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 65,
+					"id" : "pico_float_pico_headers::@34bdbf50623dcb85eac7",
+					"jsonFile" : "target-pico_float_pico_headers-Release-aad416e45c4285e8e4bc.json",
+					"name" : "pico_float_pico_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 79,
+					"id" : "pico_i2c_slave::@8ab26f54d61997c81efe",
+					"jsonFile" : "target-pico_i2c_slave-Release-b7a025f30ddcdaf6ac66.json",
+					"name" : "pico_i2c_slave",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 79,
+					"id" : "pico_i2c_slave_headers::@8ab26f54d61997c81efe",
+					"jsonFile" : "target-pico_i2c_slave_headers-Release-04d1e1c48639c03221e3.json",
+					"name" : "pico_i2c_slave_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 63,
+					"id" : "pico_int64_ops::@ab1ccc05594a9ba490cb",
+					"jsonFile" : "target-pico_int64_ops-Release-3296e87b040afd78d067.json",
+					"name" : "pico_int64_ops",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 63,
+					"id" : "pico_int64_ops_compiler::@ab1ccc05594a9ba490cb",
+					"jsonFile" : "target-pico_int64_ops_compiler-Release-e92d03a426df2265f8b6.json",
+					"name" : "pico_int64_ops_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 63,
+					"id" : "pico_int64_ops_compiler_headers::@ab1ccc05594a9ba490cb",
+					"jsonFile" : "target-pico_int64_ops_compiler_headers-Release-3b231624325b61c253cd.json",
+					"name" : "pico_int64_ops_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 63,
+					"id" : "pico_int64_ops_default::@ab1ccc05594a9ba490cb",
+					"jsonFile" : "target-pico_int64_ops_default-Release-daf0ee3a91690b2a3240.json",
+					"name" : "pico_int64_ops_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 63,
+					"id" : "pico_int64_ops_headers::@ab1ccc05594a9ba490cb",
+					"jsonFile" : "target-pico_int64_ops_headers-Release-a051eaa4fb4f975191d0.json",
+					"name" : "pico_int64_ops_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 63,
+					"id" : "pico_int64_ops_pico::@ab1ccc05594a9ba490cb",
+					"jsonFile" : "target-pico_int64_ops_pico-Release-b1ed50c377cc1ec18ef7.json",
+					"name" : "pico_int64_ops_pico",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 63,
+					"id" : "pico_int64_ops_pico_headers::@ab1ccc05594a9ba490cb",
+					"jsonFile" : "target-pico_int64_ops_pico_headers-Release-611cf4330367538f0158.json",
+					"name" : "pico_int64_ops_pico_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_llvm_libc_interface::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_llvm_libc_interface-Release-28e325efe2b97c444d9f.json",
+					"name" : "pico_llvm_libc_interface",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_llvm_libc_interface_headers::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_llvm_libc_interface_headers-Release-308cbf67954ca053c485.json",
+					"name" : "pico_llvm_libc_interface_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 66,
+					"id" : "pico_low_power::@1d3a92d146eee19c7fc1",
+					"jsonFile" : "target-pico_low_power-Release-ba782463c0d03b45dae1.json",
+					"name" : "pico_low_power",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 66,
+					"id" : "pico_low_power_headers::@1d3a92d146eee19c7fc1",
+					"jsonFile" : "target-pico_low_power_headers-Release-eccebca14bf091805edd.json",
+					"name" : "pico_low_power_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 68,
+					"id" : "pico_malloc::@4c8c2e90fff1e2188e9b",
+					"jsonFile" : "target-pico_malloc-Release-0d285dbd1c6690a7d2d1.json",
+					"name" : "pico_malloc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 68,
+					"id" : "pico_malloc_headers::@4c8c2e90fff1e2188e9b",
+					"jsonFile" : "target-pico_malloc_headers-Release-ea13b0e28f64199fa1a2.json",
+					"name" : "pico_malloc_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 67,
+					"id" : "pico_mem_ops::@33009e7ae98248310cdb",
+					"jsonFile" : "target-pico_mem_ops-Release-f8df5bdbcbbb6904aaa9.json",
+					"name" : "pico_mem_ops",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 67,
+					"id" : "pico_mem_ops_compiler::@33009e7ae98248310cdb",
+					"jsonFile" : "target-pico_mem_ops_compiler-Release-5bbf138ac95ed2dc7ee2.json",
+					"name" : "pico_mem_ops_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 67,
+					"id" : "pico_mem_ops_compiler_headers::@33009e7ae98248310cdb",
+					"jsonFile" : "target-pico_mem_ops_compiler_headers-Release-1b4636902640f36f2182.json",
+					"name" : "pico_mem_ops_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 67,
+					"id" : "pico_mem_ops_default::@33009e7ae98248310cdb",
+					"jsonFile" : "target-pico_mem_ops_default-Release-38d72f7fd344227989c0.json",
+					"name" : "pico_mem_ops_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 67,
+					"id" : "pico_mem_ops_headers::@33009e7ae98248310cdb",
+					"jsonFile" : "target-pico_mem_ops_headers-Release-db6860e38223880ca7ef.json",
+					"name" : "pico_mem_ops_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 67,
+					"id" : "pico_mem_ops_pico::@33009e7ae98248310cdb",
+					"jsonFile" : "target-pico_mem_ops_pico-Release-f5c1985dee6615f19389.json",
+					"name" : "pico_mem_ops_pico",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 67,
+					"id" : "pico_mem_ops_pico_headers::@33009e7ae98248310cdb",
+					"jsonFile" : "target-pico_mem_ops_pico_headers-Release-3c6138752cfa18c9a216.json",
+					"name" : "pico_mem_ops_pico_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 57,
+					"id" : "pico_multicore::@9a13c1d01dbacaad7b33",
+					"jsonFile" : "target-pico_multicore-Release-0b65ffee124034c09ab8.json",
+					"name" : "pico_multicore",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 57,
+					"id" : "pico_multicore_headers::@9a13c1d01dbacaad7b33",
+					"jsonFile" : "target-pico_multicore_headers-Release-3445f5da70e7602bb95e.json",
+					"name" : "pico_multicore_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_newlib_interface::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_newlib_interface-Release-273f149bcc6ea7515c19.json",
+					"name" : "pico_newlib_interface",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_newlib_interface_headers::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_newlib_interface_headers-Release-f1635d6dd2cd67e21364.json",
+					"name" : "pico_newlib_interface_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_picolibc_interface::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_picolibc_interface-Release-e3430d720d095acd9b37.json",
+					"name" : "pico_picolibc_interface",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 88,
+					"id" : "pico_picolibc_interface_headers::@92c8088a6d6c1413af70",
+					"jsonFile" : "target-pico_picolibc_interface_headers-Release-0c71bff1f2a02cd02fde.json",
+					"name" : "pico_picolibc_interface_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 17,
+					"id" : "pico_platform::@d35835891450e20c80bd",
+					"jsonFile" : "target-pico_platform-Release-586dcbe186ebaa17b7b5.json",
+					"name" : "pico_platform",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 50,
+					"id" : "pico_platform_common::@43a271576fb1743a738e",
+					"jsonFile" : "target-pico_platform_common-Release-8e9dea256332208294a4.json",
+					"name" : "pico_platform_common",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 50,
+					"id" : "pico_platform_common_headers::@43a271576fb1743a738e",
+					"jsonFile" : "target-pico_platform_common_headers-Release-981c536d7bb792a21121.json",
+					"name" : "pico_platform_common_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 51,
+					"id" : "pico_platform_compiler::@08fbc75cfba5884e2c06",
+					"jsonFile" : "target-pico_platform_compiler-Release-91f26a9aa9bd9407b209.json",
+					"name" : "pico_platform_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 51,
+					"id" : "pico_platform_compiler_headers::@08fbc75cfba5884e2c06",
+					"jsonFile" : "target-pico_platform_compiler_headers-Release-c3b3626212da7ec8ea2d.json",
+					"name" : "pico_platform_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 17,
+					"id" : "pico_platform_headers::@d35835891450e20c80bd",
+					"jsonFile" : "target-pico_platform_headers-Release-f0a7ac283e7b72393259.json",
+					"name" : "pico_platform_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 53,
+					"id" : "pico_platform_panic::@ed40bd03e4b87106b7a3",
+					"jsonFile" : "target-pico_platform_panic-Release-1020ddc076fe60371c57.json",
+					"name" : "pico_platform_panic",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 53,
+					"id" : "pico_platform_panic_headers::@ed40bd03e4b87106b7a3",
+					"jsonFile" : "target-pico_platform_panic_headers-Release-3198ab6ff12314cf80ee.json",
+					"name" : "pico_platform_panic_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 52,
+					"id" : "pico_platform_sections::@04fde5ae655d3f8b4741",
+					"jsonFile" : "target-pico_platform_sections-Release-933c8ddf0180196095de.json",
+					"name" : "pico_platform_sections",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 52,
+					"id" : "pico_platform_sections_headers::@04fde5ae655d3f8b4741",
+					"jsonFile" : "target-pico_platform_sections_headers-Release-9d9b1ecbb61b4eff1c10.json",
+					"name" : "pico_platform_sections_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf-Release-e8a17f431bbc0abbe52c.json",
+					"name" : "pico_printf",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_compiler::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_compiler-Release-a0b2d3e70d69d40feeb9.json",
+					"name" : "pico_printf_compiler",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_compiler_headers::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_compiler_headers-Release-938a56c69b36e3baaee0.json",
+					"name" : "pico_printf_compiler_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_default::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_default-Release-f866c60e1b1a810fddbc.json",
+					"name" : "pico_printf_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_headers::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_headers-Release-1927fc4836bf8c930fd1.json",
+					"name" : "pico_printf_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_none::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_none-Release-e845adc5bfdf9a1aedf2.json",
+					"name" : "pico_printf_none",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_none_headers::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_none_headers-Release-b9629fb81208d566db21.json",
+					"name" : "pico_printf_none_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_pico::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_pico-Release-74bd8709ec1c1fbe1122.json",
+					"name" : "pico_printf_pico",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 69,
+					"id" : "pico_printf_pico_headers::@7ce8e26071a1a2a63905",
+					"jsonFile" : "target-pico_printf_pico_headers-Release-40ba129360367d02c065.json",
+					"name" : "pico_printf_pico_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 70,
+					"id" : "pico_rand::@4c79d50e28622b798e21",
+					"jsonFile" : "target-pico_rand-Release-3bb3a1e826eaddc3c905.json",
+					"name" : "pico_rand",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 70,
+					"id" : "pico_rand_headers::@4c79d50e28622b798e21",
+					"jsonFile" : "target-pico_rand_headers-Release-e914e5a2b8f4150910f7.json",
+					"name" : "pico_rand_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 96,
+					"id" : "pico_runtime::@8bd1207636785ef5e642",
+					"jsonFile" : "target-pico_runtime-Release-2cb9f0c0169ce2a5697b.json",
+					"name" : "pico_runtime",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 96,
+					"id" : "pico_runtime_headers::@8bd1207636785ef5e642",
+					"jsonFile" : "target-pico_runtime_headers-Release-67dc4d2ae9df597b92f5.json",
+					"name" : "pico_runtime_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 95,
+					"id" : "pico_runtime_init::@433da35893c4395dd551",
+					"jsonFile" : "target-pico_runtime_init-Release-6e1372e96640b4bfb460.json",
+					"name" : "pico_runtime_init",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 95,
+					"id" : "pico_runtime_init_headers::@433da35893c4395dd551",
+					"jsonFile" : "target-pico_runtime_init_headers-Release-8832a22c23664e013738.json",
+					"name" : "pico_runtime_init_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 90,
+					"id" : "pico_standard_binary_info::@c280859e476eb653c3ad",
+					"jsonFile" : "target-pico_standard_binary_info-Release-c2cc6299eea209e1c883.json",
+					"name" : "pico_standard_binary_info",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 90,
+					"id" : "pico_standard_binary_info_headers::@c280859e476eb653c3ad",
+					"jsonFile" : "target-pico_standard_binary_info_headers-Release-8e6e94b644dbe3e668e1.json",
+					"name" : "pico_standard_binary_info_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 91,
+					"id" : "pico_standard_link::@128212700d4d2b2d40a9",
+					"jsonFile" : "target-pico_standard_link-Release-466550ca17307a1f90b1.json",
+					"name" : "pico_standard_link",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 91,
+					"id" : "pico_standard_link_headers::@128212700d4d2b2d40a9",
+					"jsonFile" : "target-pico_standard_link_headers-Release-35803d1807a92a45eaa9.json",
+					"name" : "pico_standard_link_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 94,
+					"id" : "pico_status_led::@c2e5f126dae27421b95b",
+					"jsonFile" : "target-pico_status_led-Release-83b13f4747331e96cb07.json",
+					"name" : "pico_status_led",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 94,
+					"id" : "pico_status_led_headers::@c2e5f126dae27421b95b",
+					"jsonFile" : "target-pico_status_led_headers-Release-5690cfbe24eadb912245.json",
+					"name" : "pico_status_led_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 97,
+					"id" : "pico_stdio::@d2414feb1b3aa36aaee4",
+					"jsonFile" : "target-pico_stdio-Release-c4182e680ee0b68be627.json",
+					"name" : "pico_stdio",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 97,
+					"id" : "pico_stdio_headers::@d2414feb1b3aa36aaee4",
+					"jsonFile" : "target-pico_stdio_headers-Release-0b2ce5a9c335b93c36e2.json",
+					"name" : "pico_stdio_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 74,
+					"id" : "pico_stdio_rtt::@912f579280a00aafd447",
+					"jsonFile" : "target-pico_stdio_rtt-Release-d3ccc81f886b139ca1c0.json",
+					"name" : "pico_stdio_rtt",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 74,
+					"id" : "pico_stdio_rtt_headers::@912f579280a00aafd447",
+					"jsonFile" : "target-pico_stdio_rtt_headers-Release-c539a2e0981fad6e7cdb.json",
+					"name" : "pico_stdio_rtt_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 72,
+					"id" : "pico_stdio_semihosting::@3a820ae500b32caf4afd",
+					"jsonFile" : "target-pico_stdio_semihosting-Release-dd9a003bcba186533673.json",
+					"name" : "pico_stdio_semihosting",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 72,
+					"id" : "pico_stdio_semihosting_headers::@3a820ae500b32caf4afd",
+					"jsonFile" : "target-pico_stdio_semihosting_headers-Release-fc03ba212f0b63ae1de9.json",
+					"name" : "pico_stdio_semihosting_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 73,
+					"id" : "pico_stdio_uart::@41da9ab4695f61e3e078",
+					"jsonFile" : "target-pico_stdio_uart-Release-9f2fe78da37b13fede5a.json",
+					"name" : "pico_stdio_uart",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 73,
+					"id" : "pico_stdio_uart_headers::@41da9ab4695f61e3e078",
+					"jsonFile" : "target-pico_stdio_uart_headers-Release-fae1442d1b4bf2bb332b.json",
+					"name" : "pico_stdio_uart_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 98,
+					"id" : "pico_stdlib::@bdd74ac35cb4d45b5067",
+					"jsonFile" : "target-pico_stdlib-Release-1b8825c34e2a6fa5c76a.json",
+					"name" : "pico_stdlib",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 15,
+					"id" : "pico_stdlib_headers::@9d44efe1ea89b0d66d81",
+					"jsonFile" : "target-pico_stdlib_headers-Release-d2154021a71b87af9bc3.json",
+					"name" : "pico_stdlib_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync-Release-1c3494cb8c879b986ddd.json",
+					"name" : "pico_sync",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_core::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_core-Release-d6e0a2082431eb4d2945.json",
+					"name" : "pico_sync_core",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_core_headers::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_core_headers-Release-90351b35bd19a3b053b3.json",
+					"name" : "pico_sync_core_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_critical_section::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_critical_section-Release-74ae9c4858d06dfcac4d.json",
+					"name" : "pico_sync_critical_section",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_critical_section_headers::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_critical_section_headers-Release-ab6cb3ba54f1fa7e914d.json",
+					"name" : "pico_sync_critical_section_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_headers::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_headers-Release-b7ba9341b5d5669aec22.json",
+					"name" : "pico_sync_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_mutex::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_mutex-Release-c428693da0ed89703513.json",
+					"name" : "pico_sync_mutex",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_mutex_headers::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_mutex_headers-Release-9c54254757b125eab0e8.json",
+					"name" : "pico_sync_mutex_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_sem::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_sem-Release-46c074afdebb181c7196.json",
+					"name" : "pico_sync_sem",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "pico_sync_sem_headers::@04b15b98fcb37c7b0422",
+					"jsonFile" : "target-pico_sync_sem_headers-Release-0049b504fc26458c65cf.json",
+					"name" : "pico_sync_sem_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local-Release-dbdc8d465218a60ed3a2.json",
+					"name" : "pico_thread_local",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local_global::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local_global-Release-100613395004afd2140a.json",
+					"name" : "pico_thread_local_global",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local_global_headers::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local_global_headers-Release-2cab1e4c9fba10848338.json",
+					"name" : "pico_thread_local_global_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local_headers::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local_headers-Release-2b995001ccf32e319411.json",
+					"name" : "pico_thread_local_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local_none::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local_none-Release-70a79c7661f54da1a3a2.json",
+					"name" : "pico_thread_local_none",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local_none_headers::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local_none_headers-Release-05c90c584140c4914254.json",
+					"name" : "pico_thread_local_none_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local_per_thread::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local_per_thread-Release-f9c64c518f31b2c57f08.json",
+					"name" : "pico_thread_local_per_thread",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 71,
+					"id" : "pico_thread_local_per_thread_headers::@7961ecafe901dd000d34",
+					"jsonFile" : "target-pico_thread_local_per_thread_headers-Release-2058967bc2b5abdf03d2.json",
+					"name" : "pico_thread_local_per_thread_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 13,
+					"id" : "pico_time::@ed071ba82cca6745b785",
+					"jsonFile" : "target-pico_time-Release-acf21a0767e82bcb1c70.json",
+					"name" : "pico_time",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 86,
+					"id" : "pico_time_adapter::@eef2d1a5569c9ea43cc2",
+					"jsonFile" : "target-pico_time_adapter-Release-566cffe965daf080b733.json",
+					"name" : "pico_time_adapter",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 86,
+					"id" : "pico_time_adapter_headers::@eef2d1a5569c9ea43cc2",
+					"jsonFile" : "target-pico_time_adapter_headers-Release-29e7ab00a3dca883e4e4.json",
+					"name" : "pico_time_adapter_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 13,
+					"id" : "pico_time_headers::@ed071ba82cca6745b785",
+					"jsonFile" : "target-pico_time_headers-Release-1faf1f38ab82a6cf2a6d.json",
+					"name" : "pico_time_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 58,
+					"id" : "pico_unique_id::@36eb7f981929521e7e8e",
+					"jsonFile" : "target-pico_unique_id-Release-b603d5420155414f65c9.json",
+					"name" : "pico_unique_id",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 58,
+					"id" : "pico_unique_id_headers::@36eb7f981929521e7e8e",
+					"jsonFile" : "target-pico_unique_id_headers-Release-6545f3dc94c52abce0d3.json",
+					"name" : "pico_unique_id_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "pico_usb_reset_interface_headers::@018505daf96f541e87e0",
+					"jsonFile" : "target-pico_usb_reset_interface_headers-Release-c64c5a26052009e5fab7.json",
+					"name" : "pico_usb_reset_interface_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "pico_util::@ae1b41bac91fbd4bd90b",
+					"jsonFile" : "target-pico_util-Release-fab9101a7727bb0d2204.json",
+					"name" : "pico_util",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "pico_util_headers::@ae1b41bac91fbd4bd90b",
+					"jsonFile" : "target-pico_util_headers-Release-c262f99d58ec4296118c.json",
+					"name" : "pico_util_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "picotool::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-picotool-Release-c0db236dae7c28615d03.json",
+					"name" : "picotool",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 94,
+					"id" : "pioasm::@c2e5f126dae27421b95b",
+					"jsonFile" : "target-pioasm-Release-58a249dcec5e94876968.json",
+					"name" : "pioasm",
+					"projectIndex" : 1
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4,
+						237
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Release-c0864588125d49672f2a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						3
+					],
+					"build" : "pico-sdk",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						99
+					],
+					"jsonFile" : "directory-pico-sdk-Release-4cf8e9811282683aa83c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk"
+				},
+				{
+					"build" : "pico-sdk/tools",
+					"jsonFile" : "directory-pico-sdk.tools-Release-8561408848f1a5b51ef1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/tools"
+				},
+				{
+					"build" : "pico-sdk/src",
+					"childIndexes" : 
+					[
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59,
+						60,
+						61,
+						62,
+						63,
+						64,
+						65,
+						66,
+						67,
+						68,
+						69,
+						70,
+						71,
+						72,
+						73,
+						74,
+						75,
+						76,
+						77,
+						78,
+						79,
+						80,
+						81,
+						82,
+						83,
+						84,
+						85,
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						92,
+						94,
+						95,
+						96,
+						97,
+						98
+					],
+					"jsonFile" : "directory-pico-sdk.src-Release-c8ad9302c4a3a0686390.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						6
+					],
+					"build" : "pico-sdk/src/common/boot_picobin_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.boot_picobin_headers-Release-21d8fe51e074b238b315.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/boot_picobin_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						7
+					],
+					"build" : "pico-sdk/src/common/boot_picoboot_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.boot_picoboot_headers-Release-b0aaac7cbe0f671ded8d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/boot_picoboot_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						10
+					],
+					"build" : "pico-sdk/src/common/boot_uf2_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.boot_uf2_headers-Release-c3efaa8440c77d79cdfd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/boot_uf2_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						87,
+						88
+					],
+					"build" : "pico-sdk/src/common/pico_base_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_base_headers-Release-92274b0c370d7570404f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_base_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						234
+					],
+					"build" : "pico-sdk/src/common/pico_usb_reset_interface_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_usb_reset_interface_headers-Release-04b59e384f59596b187f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_usb_reset_interface_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						95
+					],
+					"build" : "pico-sdk/src/common/pico_bit_ops_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_bit_ops_headers-Release-4b7868daccba4c32369b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_bit_ops_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						89,
+						90
+					],
+					"build" : "pico-sdk/src/common/pico_binary_info",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_binary_info-Release-a99d0359240eb704f582.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_binary_info"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						117
+					],
+					"build" : "pico-sdk/src/common/pico_divider_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_divider_headers-Release-f8ccdae2cad7b7dfa4b8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_divider_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						210,
+						211,
+						212,
+						213,
+						214,
+						215,
+						216,
+						217,
+						218,
+						219
+					],
+					"build" : "pico-sdk/src/common/pico_sync",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_sync-Release-68150268ef9b6d84af6f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_sync"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						228,
+						231
+					],
+					"build" : "pico-sdk/src/common/pico_time",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_time-Release-ac6a796d51717f78bacf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_time"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						235,
+						236
+					],
+					"build" : "pico-sdk/src/common/pico_util",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_util-Release-bce007059030a85178d0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_util"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						209
+					],
+					"build" : "pico-sdk/src/common/pico_stdlib_headers",
+					"jsonFile" : "directory-pico-sdk.src.common.pico_stdlib_headers-Release-2adb5f81543223aab6bc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/pico_stdlib_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						19,
+						20
+					],
+					"build" : "pico-sdk/src/common/hardware_claim",
+					"jsonFile" : "directory-pico-sdk.src.common.hardware_claim-Release-c24d5eda1c312bffd6bb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/common/hardware_claim"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						169,
+						174
+					],
+					"build" : "pico-sdk/src/rp2040/pico_platform",
+					"jsonFile" : "directory-pico-sdk.src.rp2040.pico_platform-Release-8da44b1a8f2847f09742.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2040/pico_platform"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						45,
+						46
+					],
+					"build" : "pico-sdk/src/rp2040/hardware_regs",
+					"jsonFile" : "directory-pico-sdk.src.rp2040.hardware_regs-Release-a676a68ef98a9de450dd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2040/hardware_regs"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						55,
+						56
+					],
+					"build" : "pico-sdk/src/rp2040/hardware_structs",
+					"jsonFile" : "directory-pico-sdk.src.rp2040.hardware_structs-Release-c52f9b73356e910c488c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2040/hardware_structs"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						8,
+						9
+					],
+					"build" : "pico-sdk/src/rp2040/boot_stage2",
+					"jsonFile" : "directory-pico-sdk.src.rp2040.boot_stage2-Release-9f5bd1036bf1838dfe87.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2040/boot_stage2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						15,
+						16
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_base",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_base-Release-84df9aaf6d5e710bd47e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_base"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						13,
+						14
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_adc",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_adc-Release-aa75e8b3c3629c1cf835.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_adc"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						17,
+						18
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_boot_lock",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_boot_lock-Release-565cd5704ec2fd3cac60.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_boot_lock"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						21,
+						22
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_clocks",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_clocks-Release-5143270d41e8bbf03795.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_clocks"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						23,
+						24
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_divider",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_divider-Release-f12ceef0449b37ee468f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_divider"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						25,
+						26
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_dma",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_dma-Release-d5473ae15839a557e26c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_dma"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						27,
+						28
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_exception",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_exception-Release-331580a4d7cd69e54232.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_exception"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						29,
+						30
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_flash",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_flash-Release-92c41af28ca17ec99819.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_flash"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						31,
+						32
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_gpio",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_gpio-Release-994918a8e8b8b08bfed8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_gpio"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						33,
+						34
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_i2c",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_i2c-Release-9bd4010e256cf795da95.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_i2c"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						35,
+						36
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_interp",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_interp-Release-38186dec1b9b4fed44b1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_interp"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						37,
+						38
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_irq",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_irq-Release-4e3e17b7eec951092227.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_irq"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						39,
+						40
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_pio",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_pio-Release-12b00a01d91b6f489df7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_pio"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						41,
+						42
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_pll",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_pll-Release-388e839c352dc0675f1a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_pll"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						43,
+						44
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_pwm",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_pwm-Release-4ecd374d8c2c32b68c32.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_pwm"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						47,
+						48
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_resets",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_resets-Release-e34366e7ff7e19d4e1e1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_resets"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						49,
+						50
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_rosc",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_rosc-Release-75ca3936d94a6aefce5b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_rosc"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						51,
+						52
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_rtc",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_rtc-Release-db974c3b3051449f4a77.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_rtc"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						53,
+						54
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_spi",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_spi-Release-529a3c0649331d741407.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_spi"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						57,
+						58
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_sync",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_sync-Release-7017bfc84f2163fca793.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_sync"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						59,
+						60
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_sync_spin_lock",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_sync_spin_lock-Release-baf0591e40ae867186a2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_sync_spin_lock"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						61,
+						62
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_ticks",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_ticks-Release-594d52b32aa8f80c7dbb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_ticks"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						63,
+						64
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_timer",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_timer-Release-e2464b084ffce7590791.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_timer"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						65,
+						66
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_uart",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_uart-Release-38d17ba00ad8a1dc97be.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_uart"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						67,
+						68
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_vreg",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_vreg-Release-e5b51430c71d27ba75e5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_vreg"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						69,
+						70
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_watchdog",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_watchdog-Release-c1c78c6dab57e5beed85.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_watchdog"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						71,
+						72
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_xip_cache",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_xip_cache-Release-b6334ce51d5011e6ba15.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_xip_cache"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						73,
+						74
+					],
+					"build" : "pico-sdk/src/rp2_common/hardware_xosc",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.hardware_xosc-Release-f65af68217f8f3eddcfc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/hardware_xosc"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						5
+					],
+					"build" : "pico-sdk/src/rp2_common/boot_bootrom_headers",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.boot_bootrom_headers-Release-16bf1179d45843d1a6fd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/boot_bootrom_headers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						170,
+						171
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_platform_common",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_platform_common-Release-f580e1f6b9f1e076d0bd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_platform_common"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						172,
+						173
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_platform_compiler",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_platform_compiler-Release-38c9acb35f13f37b541c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_platform_compiler"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						177,
+						178
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_platform_sections",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_platform_sections-Release-58cd8588b5e987c2e99a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_platform_sections"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						175,
+						176
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_platform_panic",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_platform_panic-Release-c562b3e004b0974515a5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_platform_panic"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						75,
+						76
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_aon_timer",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_aon_timer-Release-074eaa1ea9b7b92450b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_aon_timer"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						98,
+						99,
+						100
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_bootrom",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_bootrom-Release-8509bdc7419da3198cb1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_bootrom"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						101,
+						102
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_bootsel_via_double_reset",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_bootsel_via_double_reset-Release-78ec2995a0e48659ae8d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_bootsel_via_double_reset"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						163,
+						164
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_multicore",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_multicore-Release-6fb374104d93e7100416.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_multicore"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						232,
+						233
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_unique_id",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_unique_id-Release-ae12f49f06420c79d5ba.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_unique_id"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						85,
+						86
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_atomic",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_atomic-Release-40a32baa5802d863c6c0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_atomic"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						91,
+						92,
+						93,
+						94,
+						96,
+						97
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_bit_ops",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_bit_ops-Release-8e9736be41e5520aa3a7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_bit_ops"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						109,
+						110,
+						111,
+						112,
+						113,
+						114,
+						115,
+						116,
+						118
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_divider",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_divider-Release-fe03b29b6624beffae0c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_divider"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						119,
+						120,
+						121,
+						122,
+						123,
+						124,
+						125,
+						126,
+						127
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_double",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_double-Release-27ff3d9a7b58d2d2b9d1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_double"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						143,
+						144,
+						145,
+						146,
+						147,
+						148,
+						149
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_int64_ops",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_int64_ops-Release-8835af7086ed78ac60e8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_int64_ops"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						130,
+						131
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_flash",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_flash-Release-e868716e2378929c879c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_flash"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						132,
+						133,
+						134,
+						135,
+						136,
+						137,
+						138,
+						139,
+						140
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_float",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_float-Release-839fc23e605ab6e8f025.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_float"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						152,
+						153
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_low_power",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_low_power-Release-08b6b1663d802daf37f3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_low_power"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						156,
+						157,
+						158,
+						159,
+						160,
+						161,
+						162
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_mem_ops",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_mem_ops-Release-5c94cbf557da6a46223e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_mem_ops"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						154,
+						155
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_malloc",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_malloc-Release-e95c55360a86d89adf69.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_malloc"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						179,
+						180,
+						181,
+						182,
+						183,
+						184,
+						185,
+						186,
+						187
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_printf",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_printf-Release-6205a907ce3561a99a3a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_printf"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						188,
+						189
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_rand",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_rand-Release-68360316828bcfd241ec.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_rand"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						220,
+						221,
+						222,
+						223,
+						224,
+						225,
+						226,
+						227
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_thread_local",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_thread_local-Release-122ec1ab6a5f5643c54f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_thread_local"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						204,
+						205
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_stdio_semihosting",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_stdio_semihosting-Release-de67843e9def93b12b91.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_stdio_semihosting"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						206,
+						207
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_stdio_uart",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_stdio_uart-Release-a73473d8e7a95a84fa3c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_stdio_uart"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						202,
+						203
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_stdio_rtt",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_stdio_rtt-Release-be63426ee86aaa27c77a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_stdio_rtt"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						11,
+						12
+					],
+					"build" : "pico-sdk/src/rp2_common/cmsis",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.cmsis-Release-c88da77dc23bcc558aba.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/cmsis"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/tinyusb",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.tinyusb-Release-41bb4dc55a233b3c7c1f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/tinyusb"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_stdio_usb",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_stdio_usb-Release-fabef2c6cf73a18a5c54.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_stdio_usb"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_usb_reset",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_usb_reset-Release-790496d49cf0b20fe179.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_usb_reset"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						141,
+						142
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_i2c_slave",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_i2c_slave-Release-d3537cb25f978f6348d7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_i2c_slave"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						77,
+						78,
+						79,
+						80,
+						81,
+						82,
+						83,
+						84
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_async_context",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_async_context-Release-06602dad49034874d6fb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_async_context"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_btstack",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_btstack-Release-4197394b7bd027b5bd94.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_btstack"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_cyw43_driver",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_cyw43_driver-Release-76ae6b73c68dd52aeae8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_cyw43_driver"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_mbedtls",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_mbedtls-Release-ee339ce84436be5006e0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_mbedtls"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_lwip",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_lwip-Release-818c4aa9e480fb88349d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_lwip"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_cyw43_arch",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_cyw43_arch-Release-fee19600e9aac577331e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_cyw43_arch"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						229,
+						230
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_time_adapter",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_time_adapter-Release-2e6d2a19701732d8c1e5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_time_adapter"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						105,
+						106
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_crt0",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_crt0-Release-8c5ea0b3ffa908bbf982.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_crt0"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						103,
+						104,
+						150,
+						151,
+						165,
+						166,
+						167,
+						168
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_clib_interface",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_clib_interface-Release-ce288f975288b31f6b18.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_clib_interface"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						107,
+						108
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_cxx_options",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_cxx_options-Release-2d017f73c89323d2d3b5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_cxx_options"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						194,
+						195
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_standard_binary_info",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_standard_binary_info-Release-b999a410bd92c1fe0b78.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_standard_binary_info"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						196,
+						197
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_standard_link",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_standard_link-Release-62d7c12052ea00f69add.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_standard_link"
+				},
+				{
+					"build" : "pico-sdk/src/rp2_common/pico_fix",
+					"childIndexes" : 
+					[
+						93
+					],
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_fix-Release-346471cc3d8b7b5eba9d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_fix"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						128,
+						129
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_fix.rp2040_usb_device_enumeration-Release-765056061980e9db677a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 92,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						198,
+						199,
+						238
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_status_led",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_status_led-Release-b66941f667baa921cb0f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_status_led",
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						192,
+						193
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_runtime_init",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_runtime_init-Release-233937f5eeaca613f880.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_runtime_init"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						190,
+						191
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_runtime",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_runtime-Release-699ce7d1fef8ba90127e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_runtime"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						200,
+						201
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_stdio",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_stdio-Release-420999059ee3be4174b4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_stdio"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						208
+					],
+					"build" : "pico-sdk/src/rp2_common/pico_stdlib",
+					"jsonFile" : "directory-pico-sdk.src.rp2_common.pico_stdlib-Release-a45cfe8e7bcb693792a1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/src/rp2_common/pico_stdlib"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : "pico-sdk/docs",
+					"jsonFile" : "directory-pico-sdk.docs-Release-a63c01228a0ddd805fb1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/home/yas/pico-sdk/docs"
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4,
+						237
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "main",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59,
+						60,
+						61,
+						62,
+						63,
+						64,
+						65,
+						66,
+						67,
+						68,
+						69,
+						70,
+						71,
+						72,
+						73,
+						74,
+						75,
+						76,
+						77,
+						78,
+						79,
+						80,
+						81,
+						82,
+						83,
+						84,
+						85,
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						92,
+						93,
+						94,
+						95,
+						96,
+						97,
+						98,
+						99,
+						100,
+						101,
+						102,
+						103,
+						104,
+						105,
+						106,
+						107,
+						108,
+						109,
+						110,
+						111,
+						112,
+						113,
+						114,
+						115,
+						116,
+						117,
+						118,
+						119,
+						120,
+						121,
+						122,
+						123,
+						124,
+						125,
+						126,
+						127,
+						128,
+						129,
+						130,
+						131,
+						132,
+						133,
+						134,
+						135,
+						136,
+						137,
+						138,
+						139,
+						140,
+						141,
+						142,
+						143,
+						144,
+						145,
+						146,
+						147,
+						148,
+						149,
+						150,
+						151,
+						152,
+						153,
+						154,
+						155,
+						156,
+						157,
+						158,
+						159,
+						160,
+						161,
+						162,
+						163,
+						164,
+						165,
+						166,
+						167,
+						168,
+						169,
+						170,
+						171,
+						172,
+						173,
+						174,
+						175,
+						176,
+						177,
+						178,
+						179,
+						180,
+						181,
+						182,
+						183,
+						184,
+						185,
+						186,
+						187,
+						188,
+						189,
+						190,
+						191,
+						192,
+						193,
+						194,
+						195,
+						196,
+						197,
+						198,
+						199,
+						200,
+						201,
+						202,
+						203,
+						204,
+						205,
+						206,
+						207,
+						208,
+						209,
+						210,
+						211,
+						212,
+						213,
+						214,
+						215,
+						216,
+						217,
+						218,
+						219,
+						220,
+						221,
+						222,
+						223,
+						224,
+						225,
+						226,
+						227,
+						228,
+						229,
+						230,
+						231,
+						232,
+						233,
+						234,
+						235,
+						236,
+						238
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59,
+						60,
+						61,
+						62,
+						63,
+						64,
+						65,
+						66,
+						67,
+						68,
+						69,
+						70,
+						71,
+						72,
+						73,
+						74,
+						75,
+						76,
+						77,
+						78,
+						79,
+						80,
+						81,
+						82,
+						83,
+						84,
+						85,
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						92,
+						93,
+						94,
+						95,
+						96,
+						97,
+						98,
+						99
+					],
+					"name" : "pico_sdk",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 20,
+					"id" : "bs2_default::@efaae0dfea37ab6992ce",
+					"jsonFile" : "target-bs2_default-Release-d8ad78443c0b309731e9.json",
+					"name" : "bs2_default",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "bs2_default_bin::@efaae0dfea37ab6992ce",
+					"jsonFile" : "target-bs2_default_bin-Release-6874ecd588a63e04a9a8.json",
+					"name" : "bs2_default_bin",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "bs2_default_library::@efaae0dfea37ab6992ce",
+					"jsonFile" : "target-bs2_default_library-Release-00ced7c3ec69738c0309.json",
+					"name" : "bs2_default_library",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "main::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-main-Release-97514eade71b6d7fc75f.json",
+					"name" : "main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 94,
+					"id" : "pico_status_led_ws2812_pio_h::@c2e5f126dae27421b95b",
+					"jsonFile" : "target-pico_status_led_ws2812_pio_h-Release-1c7d7d67fcc2d29606be.json",
+					"name" : "pico_status_led_ws2812_pio_h",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 94,
+					"id" : "pioasmBuild::@c2e5f126dae27421b95b",
+					"jsonFile" : "target-pioasmBuild-Release-3ada35141718afdb4148.json",
+					"name" : "pioasmBuild",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/yas/Documents/pico/pwmg/build",
+		"source" : "/home/yas/Documents/pico/pwmg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	}
+}

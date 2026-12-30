@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/yas/Documents/pico/pwmg/build/CMakeFiles/picotoolBuild
+/home/yas/Documents/pico/pwmg/build/CMakeFiles/picotoolBuild.rule
+/home/yas/Documents/pico/pwmg/build/CMakeFiles/picotoolBuild-complete.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/yas/Documents/pico/pwmg/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule
